@@ -6,10 +6,9 @@ defmodule ExProcessMonitor.Application do
   @impl true
   def start() do
     children = [
-      ExProcessMonitor.Supervisor
     ]
 
-    opts = [strategy: :one_for_one, name: ExProcessMonitor.Supervisor]
+    opts = [strategy: :one_for_one]
     Supervisor.start_link(children, opts)
   end
 end
