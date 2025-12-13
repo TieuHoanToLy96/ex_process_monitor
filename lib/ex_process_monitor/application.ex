@@ -4,7 +4,7 @@ defmodule ExProcessMonitor.Application do
   use Application
 
   @impl true
-  def start() do
+  def start(_, _) do
     children = [
     ]
 
